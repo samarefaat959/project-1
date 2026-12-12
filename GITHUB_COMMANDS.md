@@ -24,7 +24,6 @@ git add .
 git commit -m "Add sales analysis charts"
 git push
 ```
-
 To receive the latest shared changes:
 ```bash
 git pull origin main
